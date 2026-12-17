@@ -16,18 +16,18 @@ export const projects = [
   {
     slug: 'step-up',
     title: 'STEP UP',
-    fullTitle: 'STEP UP Bicycle',
+    fullTitle: 'STEP UP Bike',
     field: 'Product design',
-    summary: 'A lightweight urban bicycle designed for stair carrying.',
+    summary: 'Urban bicycle designed for easy stair carrying.',
     // Under the banner, calm and centred: the line that was painted on the banner's
     // second step
     introLabel: 'Concept',
-    intro: 'A lightweight urban bicycle designed for stair carrying.',
+    intro: 'Urban bicycle designed for easy stair carrying.',
     centered: true,
     hero: null,
     // The longer version, not on the page for now
     about:
-      'In the city, a bicycle is often carried up stairs and through narrow corridors, not only ridden. STEP UP is a lightweight urban bicycle designed to be easier to carry and maneuver, without compromising its everyday functionality.',
+      'The project proposes a rethinking of bicycle use in dense urban environments, focusing not only on riding, but also on carrying the bicycle up stairs and navigating narrow spaces.',
     type: 'Industrial design student project',
     year: 2026,
     context: 'Academic project',
@@ -73,7 +73,7 @@ export const projects = [
         ...img('step-up', 'strap-close', 'Pulling out the shoulder strap'),
         wide: true,
         note: {
-          title: 'Adjustable shoulder strap',
+          title: 'Adaptive carrying strap',
           text: 'Extends and retracts as needed, allowing the bicycle to be carried over the opposite shoulder.',
         },
       },
@@ -88,8 +88,8 @@ export const projects = [
         ...img('step-up', 'bar-close', 'The folding handlebar'),
         wide: true,
         note: {
-          title: 'Folding handlebar',
-          text: 'Reduces the bicycle’s width and enables smooth movement through narrow staircases.',
+          title: 'Foldable handlebars',
+          text: 'Reduce the bicycle’s width and enable smooth movement through narrow staircases without catching on railings or disturbing other users.',
         },
       },
     ],
@@ -140,9 +140,10 @@ export const projects = [
       img('my-chair', 'reclining-studio-wide-3840x2160', 'Lying back over Pipe Dream, upside down'),
     ],
     summary:
-      'A chair exploring the meeting point between flexibility and rigidity, geometric order and organic flow.',
+      'A chair exploring the meeting point between flexibility and rigidity, geometric order and organic flow, showing how opposites can work together in harmony.',
     intro:
-      'A chair exploring the meeting point between flexibility and rigidity, geometric order and organic flow.',
+      'A chair exploring the meeting point between flexibility and rigidity, geometric order and organic flow, showing how opposites can work together in harmony.',
+    // (from her Wix site, not on the page: Width 45 cm, Depth 40 cm, Height 120 cm)
     type: 'Furniture design',
     // Placeholders until the real details come in
     year: 2026,
@@ -163,14 +164,14 @@ export const projects = [
         ...img('my-chair', 'detail2', 'The pleated textile over the frame'),
         note: {
           title: 'Pink textile',
-          text: 'A pleated pink textile wraps over the pipes, bringing flexibility and organic flow to the frame.',
+          text: 'Pleated cotton textile, handcrafted in soft pink, suspended and held by rigid cardboard rolls.',
         },
       },
       {
         ...img('my-chair', 'detail', 'A threaded elbow and tee joining the pipes'),
         note: {
           title: 'Galvanized pipes',
-          text: 'Galvanized steel pipes joined with threaded elbows and tees give the chair its geometric order and rigidity.',
+          text: '14 galvanized ½″ plumbing pipes, joined by 16 galvanized connectors.',
         },
       },
     ],
@@ -181,14 +182,14 @@ export const projects = [
     field: 'Object',
     summary: 'Who Holds Whom? An Exercise in Balance.',
     intro:
-      'Who Holds Whom? An exercise in balance between two birch plywood pieces held together by textile straps.',
+      'Who Holds Whom? An exercise in balance between two birch plywood pieces held together by three textile straps.',
     type: 'Furniture design',
     // Placeholders until the real details come in
     year: 2026,
     context: 'Academic project',
     skills: 'Skill, skill, skill',
-    // The concept, before the video (placeholder until the real text comes in)
-    concept: 'A short paragraph about the idea behind Shrafraf will go here, once the text is ready.',
+    // The concept, before the video
+    concept: 'A system of wood and textile in which, if one is removed, the other collapses.',
     // Full-screen banner: the piece nudged and rocking until it settles, played at each
     // click, under a grey veil with a pulsing dot until the first (BounceVideo.jsx; the
     // still is its last frame, at rest), with the title written large in white in the bottom left (name), it and the
@@ -213,7 +214,7 @@ export const projects = [
     // screen, with the idea over it: its lead as the title, the rest under it, smaller
     scrub: { src: '/images/shrafraf/shrafraf.mp4', poster: '/images/shrafraf/shrafraf.webp', loop: true },
     scrubLead: 'Who holds whom?',
-    scrubText: 'An exercise in balance between two birch plywood pieces held together by textile straps.',
+    scrubText: 'An exercise in balance between two birch plywood pieces held together by three textile straps.',
     // Then the rendering and the photos, in one frame, slid along to the side one by one
     // by scrolling (PhotoSlide.jsx; ratio: their shape, width / height; the frame takes the
     // first one's)
@@ -271,7 +272,7 @@ export const projects = [
         // on the middle line (both turned so the edges stand straight, the brown one
         // scaled so they're the same length, in scripts/optimize-images.mjs)
         title: 'Triangle',
-        text: 'A short explainer about this pair: what the two halves are, and what happens when they meet. Placeholder text for now.',
+        text: 'A dynamic built on trust.',
         left: img('odds-or-evens', 'browntriangle2', 'The brown half of the triangle'),
         right: img('odds-or-evens', 'whitetriangle2', 'The white half of the triangle'),
         mirror: 'left',
@@ -285,7 +286,7 @@ export const projects = [
         // touch so their ends stand straight, the white one scaled to the brown one's height
         // (scripts/optimize-images.mjs)
         title: 'Circle',
-        text: 'A short explainer about this pair: what the two halves are, and what happens when they meet. Placeholder text for now.',
+        text: 'A dynamic built on harmony.',
         left: img('odds-or-evens', 'brown-circle2', 'The brown half of the circle'),
         right: img('odds-or-evens', 'whitecircle2', 'The white half of the circle'),
         join: [638, 0],
@@ -299,14 +300,14 @@ export const projects = [
         // where they'd meet face each other; the middle line leaned to the black line's
         // angle (tilt)
         title: 'Pyramid',
-        text: 'A short explainer about this pair: what the two halves are, and what happens when they meet. Placeholder text for now.',
+        text: 'A dynamic shaped by dissonance.',
         left: img('odds-or-evens', 'brownpyr', 'The brown half of the pyramid'),
         right: img('odds-or-evens', 'whitepyr', 'The white half of the pyramid'),
         tilt: -39,
         motion: 'repel',
       },
     ],
-    todo: ['What the objects are and how they relate', 'Skills', 'Name and text for each pair'],
+    todo: ['What the objects are and how they relate', 'Skills'],
   },
   {
     // Renamed from PlayStation (it's an Xbox controller); its photos are still in the playstation folders

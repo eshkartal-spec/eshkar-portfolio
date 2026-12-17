@@ -18,8 +18,8 @@ export const site = {
     titleName: 'Eshkar',
     titleAfter: '.',
     paragraphs: [
-      'I’m a fourth-year Industrial Design student in Israel, focused on creating thoughtful, user-centered physical products.',
-      'Combining research, ergonomics and hands-on prototyping, I design intuitive solutions that balance functionality, aesthetics and real-world usability.',
+      'I’m a fourth-year Industrial Design student passionate about creating products that combine functionality, aesthetics, and meaningful user experiences.',
+      'My work focuses on user-centered design, ergonomics, research, 3D modeling, prototyping, and manufacturing. I enjoy turning complex challenges into intuitive, purposeful solutions that improve everyday life.',
     ],
     // (her portrait beside the words: shown 3:4, cut from the middle of the photo)
     photo: { src: '/images/about/hrt-290-png-best.webp', alt: 'Eshkar Karish' },
@@ -49,5 +49,5 @@ export const site = {
   },
   // Still hosted on her old Wix site; worth moving into /public before Wix goes away
   resume:
-    'https://d18cb1d5-aac7-40f3-8e01-db90374d859c.filesusr.com/ugd/d8324e_0c669b58a6334a8196a9cd530e242003.pdf',
+    'https://d18cb1d5-aac7-40f3-8e01-db90374d859c.filesusr.com/ugd/d8324e_3c8bdcd5126749c1b4356e390d10cc8c.pdf',
 }
